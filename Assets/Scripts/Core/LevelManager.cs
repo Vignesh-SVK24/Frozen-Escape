@@ -37,6 +37,8 @@ namespace FrozenEscape.Core
         private int _enemiesDefeated;
         private int _p1Knockouts;
         private int _p2Knockouts;
+        private int _lastKoFrame = -1;
+        private int _simultaneousKnockouts;
         private bool _levelCompleted;
         private bool _santaAwakenedInLevel1;
 
@@ -97,6 +99,7 @@ namespace FrozenEscape.Core
 
             foreach (PlayerController p in players)
             {
+                if (p == null) continue;
                 PlayerWarmth warmth = p.GetComponent<PlayerWarmth>();
                 if (warmth != null)
                 {
@@ -112,6 +115,7 @@ namespace FrozenEscape.Core
 
             foreach (PlayerController p in players)
             {
+                if (p == null) continue;
                 PlayerCombat combat = p.GetComponent<PlayerCombat>();
                 if (combat != null)
                 {
@@ -289,7 +293,14 @@ namespace FrozenEscape.Core
             if (cfg != null && cfg.Mode == LevelMode.PvP_SantasGarden)
             {
                 if (playerIndex == 0) _p2Knockouts++;
-                else _p1Knockouts++;
+                else if (playerIndex == 1) _p1Knockouts++;
+
+                if (_lastKoFrame == Time.frameCount)
+                {
+                    _simultaneousKnockouts++;
+                }
+                _lastKoFrame = Time.frameCount;
+
                 GameEvents.RaisePvPScoreChanged(_p1Knockouts, _p2Knockouts);
 
                 foreach (PlayerController p in players)
@@ -363,12 +374,22 @@ namespace FrozenEscape.Core
                 PlayerCombat c = p.GetComponent<PlayerCombat>();
                 if (c == null) continue;
                 if (p.PlayerIndex == 0) p1Hp = c.CurrentHealth;
-                else p2Hp = c.CurrentHealth;
+                else if (p.PlayerIndex == 1) p2Hp = c.CurrentHealth;
             }
 
-            if (p1Hp > p2Hp + 1f) return $"Garden Duel Winner: Player 1 (HP Advantage {(int)p1Hp} vs {(int)p2Hp})";
-            if (p2Hp > p1Hp + 1f) return $"Garden Duel Winner: Player 2 (HP Advantage {(int)p2Hp} vs {(int)p1Hp})";
-            return $"Garden Duel Result: Friendly Draw! ({_p1Knockouts} - {_p2Knockouts} KOs)";
+            if (p1Hp <= 0.5f && p2Hp <= 0.5f)
+            {
+                return $"Garden Duel Result: Double Knockout Tie! ({_p1Knockouts} - {_p2Knockouts} KOs)";
+            }
+
+            if (p1Hp > p2Hp + 0.5f) return $"Garden Duel Winner: Player 1 (HP Advantage {(int)p1Hp} vs {(int)p2Hp})";
+            if (p2Hp > p1Hp + 0.5f) return $"Garden Duel Winner: Player 2 (HP Advantage {(int)p2Hp} vs {(int)p1Hp})";
+
+            if (_simultaneousKnockouts > 0)
+            {
+                return $"Garden Duel Result: Simultaneous KO Tie! ({_p1Knockouts} - {_p2Knockouts} KOs)";
+            }
+            return $"Garden Duel Result: Friendly Draw! ({_p1Knockouts} - {_p2Knockouts} KOs, Tied HP)";
         }
 
         public PlayerController GetNearestAlivePlayer(Vector3 fromPosition)

@@ -42,9 +42,10 @@
 # Jetbrains Rider personal-layer settings
 *.DotSettings.user
 
-# Visual Studio / VS Code cache directories
+# Visual Studio / VS Code / JetBrains Rider cache directories
 .vs/
 .vscode/
+.idea/
 
 # Gradle cache directory
 .gradle/

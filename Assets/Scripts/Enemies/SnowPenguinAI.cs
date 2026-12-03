@@ -70,6 +70,8 @@ namespace FrozenEscape.Enemies
 
         private IEnumerator BellySlideRoutine(Transform target)
         {
+            if (target == null) yield break;
+
             _isSliding = true;
             _slideCooldownTimer = slideCooldown;
             StopMovement();

@@ -25,6 +25,8 @@ namespace FrozenEscape.Enemies
         [SerializeField] private Transform[] summonPoints;
 
         private int _currentPhase = 1;
+        private bool _phase2Triggered;
+        private bool _phase3Triggered;
         private float _giftBombTimer = 2f;
         private float _sleighChargeTimer = 4f;
         private float _summonTimer = 6f;
@@ -53,16 +55,27 @@ namespace FrozenEscape.Enemies
         private void UpdatePhase()
         {
             float ratio = MaxHealth > 0f ? _currentHealth / MaxHealth : 0f;
-            int targetPhase = ratio <= 0.35f ? 3 : (ratio <= 0.70f ? 2 : 1);
 
-            if (targetPhase != _currentPhase)
+            if (!_phase2Triggered && ratio <= 0.70f)
             {
-                _currentPhase = targetPhase;
-                if (animator != null) animator.SetInteger(GameConstants.AnimatorParams.Phase, _currentPhase);
-                AudioManager.Instance?.PlaySFX(ProceduralAudioBank.BossRoar, 0.95f, 0.04f);
-                Environment.WinterVFXHelper.SpawnBurst(transform.position + Vector3.up * 1.2f, new Color(0.95f, 0.15f, 0.2f), 28, 7f, 0.8f);
-                GameEvents.RaiseObjectiveUpdated($"Evil Santa entered Phase {_currentPhase}!");
+                _phase2Triggered = true;
+                EnterPhase(2);
             }
+
+            if (!_phase3Triggered && ratio <= 0.35f)
+            {
+                _phase3Triggered = true;
+                EnterPhase(3);
+            }
+        }
+
+        private void EnterPhase(int newPhase)
+        {
+            _currentPhase = newPhase;
+            if (animator != null) animator.SetInteger(GameConstants.AnimatorParams.Phase, _currentPhase);
+            AudioManager.Instance?.PlaySFX(ProceduralAudioBank.BossRoar, 0.95f, 0.04f);
+            Environment.WinterVFXHelper.SpawnBurst(transform.position + Vector3.up * 1.2f, new Color(0.95f, 0.15f, 0.2f), 28, 7f, 0.8f);
+            GameEvents.RaiseObjectiveUpdated($"Evil Santa entered Phase {_currentPhase}!");
         }
 
         protected override void TickChase()
@@ -121,12 +134,20 @@ namespace FrozenEscape.Enemies
 
         private IEnumerator SleighChargeRoutine(Transform target)
         {
+            if (target == null) yield break;
+
             _busyInPattern = true;
             _sleighChargeTimer = sleighChargeCooldown;
             StopMovement();
 
             FacePosition(target.position);
             yield return new WaitForSeconds(0.55f); // Windup telegraph
+
+            if (!IsAlive || target == null)
+            {
+                _busyInPattern = false;
+                yield break;
+            }
 
             Vector3 dir = (target.position - transform.position);
             dir.y = 0f;
@@ -173,15 +194,21 @@ namespace FrozenEscape.Enemies
                 if (e != null && e != this && e.IsAlive) minionCount++;
             }
 
-            if (minionCount >= maxActiveMinions) return;
+            int slotsAvailable = maxActiveMinions - minionCount;
+            if (slotsAvailable <= 0) return;
 
-            for (int i = 0; i < 2; i++)
+            int toSpawn = Mathf.Min(2, slotsAvailable);
+            for (int i = 0; i < toSpawn; i++)
             {
-                Vector3 pos = (summonPoints != null && summonPoints.Length > 0)
-                    ? summonPoints[i % summonPoints.Length].position
-                    : transform.position + (i == 0 ? transform.right : -transform.right) * 3.5f;
+                Vector3 fallbackPos = transform.position + (i == 0 ? transform.right : -transform.right) * 3.5f;
+                Transform sp = (summonPoints != null && summonPoints.Length > 0)
+                    ? summonPoints[i % summonPoints.Length]
+                    : null;
+                Vector3 pos = sp != null ? sp.position : fallbackPos;
 
-                EnemyBase prefab = (i % 2 == 0) ? snowPenguinPrefab : snowmanPrefab;
+                EnemyBase prefab = (i % 2 == 0)
+                    ? (snowPenguinPrefab != null ? snowPenguinPrefab : snowmanPrefab)
+                    : (snowmanPrefab != null ? snowmanPrefab : snowPenguinPrefab);
                 if (prefab != null)
                 {
                     Instantiate(prefab, pos, Quaternion.identity);

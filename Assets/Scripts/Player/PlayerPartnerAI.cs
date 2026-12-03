@@ -34,7 +34,7 @@ namespace FrozenEscape.Player
 
         private void Start()
         {
-            if (partnerToFollow == null && LevelManager.Instance != null)
+            if (partnerToFollow == null && LevelManager.Instance != null && LevelManager.Instance.Players != null)
             {
                 foreach (PlayerController p in LevelManager.Instance.Players)
                 {
@@ -49,6 +49,8 @@ namespace FrozenEscape.Player
 
         private void Update()
         {
+            if (_input == null) return;
+
             if (GameManager.Instance != null && GameManager.Instance.CurrentState != GameState.Playing)
             {
                 _input.SetAIInputs(false, Vector2.zero, false, false, false, false);
