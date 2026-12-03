@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e63e2c1a13d0e4dbbe4497d75056dd, type: 3}
+  m_Name: Level1_Level1_SantasGarden
+  m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
+  LevelNumber: 1
+  LevelTitle: Santa's Decorated Garden
+  SceneName: Level1_SantasGarden
+  Mode: 0
+  ObjectiveDescription: "Playful PvP! Duel your friend and smash 6 Christmas decorations\u2014until Santa notices!"
+  RequiredGardenDecorationsBroken: 6
+  RequiredKeysToEscape: 0
+  RequiredGiftsToEscape: 0
+  RequireAllEnemiesDefeated: 0
+  AmbientWarmthDrainPerSecond: 0.6
+  SnowIntensity: 0.35
+  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
+  FogDensity: 0.012
+  IntroStory: {fileID: 11400000, guid: 0e152c6d900f473428d3ef7b522357df, type: 2}
+  OutroStory: {fileID: 0}
+  LevelBGM: {fileID: 0}
+  BonusGifts: 2
+  BonusCandies: 10
+  BonusSweets: 5
+  BonusStars: 2
