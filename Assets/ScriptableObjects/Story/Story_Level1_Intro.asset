@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level1_Intro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: Santa's Winter Garden
+  - Title: 'Chapter 1: Santa''s Christmas Garden'
     Speaker: Narrator
-    NarrativeText: Two best friends enter Santa's sparkling Christmas garden for a playful snowball duel...
-    SlideImage: {fileID: 0}
+    NarrativeText: Two players sneak into Santa's sparkling garden for a friendly winter duel...
+    SlideImage: {fileID: 21300000, guid: c5ebc791fbb53b446b4329d6587f0b7c, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: Santa's Winter Garden
+  - Title: 'Chapter 1: Santa''s Christmas Garden'
     Speaker: Mission Santa
-    NarrativeText: Be careful! Don't wreck the Christmas trees, ornaments, and gift piles!
-    SlideImage: {fileID: 0}
+    NarrativeText: "Battle each other, but watch out\u2014your attacks can smash Santa's trees and ornaments!"
+    SlideImage: {fileID: 21300000, guid: c5ebc791fbb53b446b4329d6587f0b7c, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level1_SantaAngry
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: CRASH! The Garden Is Ruined!
+  - Title: CRASH! Santa Discovers the Chaos!
     Speaker: Narrator
-    NarrativeText: Every tree and ornament lies shattered in the snow! Heavy boots stomp toward the garden gate...
-    SlideImage: {fileID: 0}
+    NarrativeText: Trees lie toppled and Christmas gifts are scattered across the snow! Heavy footsteps shake the ground...
+    SlideImage: {fileID: 21300000, guid: c2dd11961b2496148bbae8864395785a, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: CRASH! The Garden Is Ruined!
+  - Title: CRASH! Santa Discovers the Chaos!
     Speaker: Mission Santa
-    NarrativeText: 'EVIL SANTA: ''WHO DESTROYED MY CHRISTMAS GARDEN?! You two will pay for this!'''
-    SlideImage: {fileID: 0}
+    NarrativeText: 'EVIL SANTA: ''WHO WRECKED MY CHRISTMAS GARDEN?! Prepare to freeze!'''
+    SlideImage: {fileID: 21300000, guid: c2dd11961b2496148bbae8864395785a, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

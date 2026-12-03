@@ -15,7 +15,7 @@ MonoBehaviour:
   WeaponName: Candy Cane Striker
   Icon: {fileID: 0}
   MeleeDamage: 22
-  MeleeRange: 2.2
+  MeleeRange: 2.3
   MeleeArcAngle: 110
   MeleeCooldown: 0.42
   MeleeKnockback: 6

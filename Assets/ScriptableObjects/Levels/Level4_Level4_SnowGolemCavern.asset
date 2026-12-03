@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Level4_Level4_SnowGolemCavern
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
   LevelNumber: 4
-  LevelTitle: Snow Golem Cavern
+  LevelTitle: Rise of the Snow Golem
   SceneName: Level4_SnowGolemCavern
   Mode: 2
-  ObjectiveDescription: Mini-Boss! Defeat the mighty Snow Golem and escape on the Sleigh!
+  ObjectiveDescription: Mini-Boss Battle! Defeat the towering Snow Golem and board the Escape Sleigh!
   RequiredGardenDecorationsBroken: 0
   RequiredKeysToEscape: 0
   RequiredGiftsToEscape: 0
   RequireAllEnemiesDefeated: 1
   AmbientWarmthDrainPerSecond: 2.5
   SnowIntensity: 0.85
-  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
-  FogDensity: 0.012
+  FogColor: {r: 0.42, g: 0.58, b: 0.8, a: 1}
+  FogDensity: 0.016
   IntroStory: {fileID: 11400000, guid: 6b04e549ed611c44cbd9d69e6773f673, type: 2}
   OutroStory: {fileID: 0}
   LevelBGM: {fileID: 0}

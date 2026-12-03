@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Level2_Level2_SnowPenguins
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
   LevelNumber: 2
-  LevelTitle: 'Frozen Pines: Snow Penguins'
+  LevelTitle: Penguin Invasion
   SceneName: Level2_SnowPenguins
   Mode: 1
-  ObjectiveDescription: Co-op Survival! Defeat Snow Penguins, collect 2 Gifts & 1 Key, stay warm by campfires, reach the Sleigh!
+  ObjectiveDescription: Co-op Survival! Defeat Snow Penguins, collect 2 Gifts & 1 Key, stay warm, and reach the Sleigh!
   RequiredGardenDecorationsBroken: 0
   RequiredKeysToEscape: 1
   RequiredGiftsToEscape: 2
   RequireAllEnemiesDefeated: 0
   AmbientWarmthDrainPerSecond: 1.8
   SnowIntensity: 0.55
-  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
-  FogDensity: 0.012
+  FogColor: {r: 0.58, g: 0.74, b: 0.9, a: 1}
+  FogDensity: 0.011
   IntroStory: {fileID: 11400000, guid: 01e943b4f47d2a84fae027f2db30cabd, type: 2}
   OutroStory: {fileID: 0}
   LevelBGM: {fileID: 0}

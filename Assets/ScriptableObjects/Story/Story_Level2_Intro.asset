@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level2_Intro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: 'Chapter 2: Snow Penguin Ambush'
+  - Title: 'Chapter 2: Penguin Invasion'
     Speaker: Narrator
-    NarrativeText: "Escaping the garden, you sprint into the Frozen Pines\u2014but Evil Santa summons a swarm of Snow Penguins!"
-    SlideImage: {fileID: 0}
+    NarrativeText: Furious Evil Santa unleashes a pack of ferocious Snow Penguins into the frozen pine forest!
+    SlideImage: {fileID: 21300000, guid: 7c4117c4844c21f4ea648ff340afca09, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: 'Chapter 2: Snow Penguin Ambush'
+  - Title: 'Chapter 2: Penguin Invasion'
     Speaker: Mission Santa
-    NarrativeText: Collect the missing Gifts and Sleigh Key, stay warm by campfires, and reach the Escape Sleigh!
-    SlideImage: {fileID: 0}
+    NarrativeText: Work together now! Collect the Gifts and Sleigh Key, stay warm by campfires, and escape!
+    SlideImage: {fileID: 21300000, guid: 7c4117c4844c21f4ea648ff340afca09, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

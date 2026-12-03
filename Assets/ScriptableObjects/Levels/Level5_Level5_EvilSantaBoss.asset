@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Level5_Level5_EvilSantaBoss
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
   LevelNumber: 5
-  LevelTitle: Evil Santa's Summit
+  LevelTitle: 'Final Boss: Evil Santa'
   SceneName: Level5_EvilSantaBoss
   Mode: 3
   ObjectiveDescription: Final Boss! Defeat Evil Santa across all 3 phases to win Christmas rewards!
@@ -23,8 +23,8 @@ MonoBehaviour:
   RequireAllEnemiesDefeated: 1
   AmbientWarmthDrainPerSecond: 2.8
   SnowIntensity: 1
-  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
-  FogDensity: 0.012
+  FogColor: {r: 0.24, g: 0.16, b: 0.3, a: 1}
+  FogDensity: 0.018
   IntroStory: {fileID: 11400000, guid: af4b400c936e61847b7d979bcf921930, type: 2}
   OutroStory: {fileID: 11400000, guid: 28508b59282621249baeb0fe983b775d, type: 2}
   LevelBGM: {fileID: 0}

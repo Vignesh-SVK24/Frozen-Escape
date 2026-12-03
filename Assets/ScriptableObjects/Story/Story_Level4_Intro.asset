@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level4_Intro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: 'Chapter 4: The Snow Golem'
+  - Title: 'Chapter 4: Rise of the Snow Golem'
     Speaker: Narrator
-    NarrativeText: Blocking the mountain pass stands a towering Snow Golem awakened by Santa's dark winter magic.
-    SlideImage: {fileID: 0}
+    NarrativeText: "At the frozen mountain pass stands the towering Snow Golem\u2014Santa's unstoppable guardian!"
+    SlideImage: {fileID: 21300000, guid: b24325e93099cb541863233254ce1aaa, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: 'Chapter 4: The Snow Golem'
+  - Title: 'Chapter 4: Rise of the Snow Golem'
     Speaker: Mission Santa
-    NarrativeText: Dodge its Frost Slam and Ice Boulders, and defeat the Golem to clear the path!
-    SlideImage: {fileID: 0}
+    NarrativeText: Dodge its Frost Slam and Ice Boulders and shatter its crystal core!
+    SlideImage: {fileID: 21300000, guid: b24325e93099cb541863233254ce1aaa, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

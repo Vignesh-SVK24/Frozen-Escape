@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Level3_Level3_SnowmenFortress
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
   LevelNumber: 3
-  LevelTitle: Snowman Fortress
+  LevelTitle: The Snowman Attack
   SceneName: Level3_SnowmenFortress
   Mode: 1
-  ObjectiveDescription: Stealth & Combat! Evade Snowmen patrols, collect 3 Gifts & 2 Keys, dodge icicles, reach the Sleigh!
+  ObjectiveDescription: Snowy Village! Fight Evil Snowmen, collect 3 Gifts & 2 Keys, dodge icicles, and reach the Sleigh!
   RequiredGardenDecorationsBroken: 0
   RequiredKeysToEscape: 2
   RequiredGiftsToEscape: 3
   RequireAllEnemiesDefeated: 0
   AmbientWarmthDrainPerSecond: 2.2
-  SnowIntensity: 0.75
-  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
-  FogDensity: 0.012
+  SnowIntensity: 0.72
+  FogColor: {r: 0.52, g: 0.66, b: 0.84, a: 1}
+  FogDensity: 0.014
   IntroStory: {fileID: 11400000, guid: cc2c180eee016774691c8b34c26df9e3, type: 2}
   OutroStory: {fileID: 0}
   LevelBGM: {fileID: 0}

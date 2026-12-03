@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level5_Intro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: 'Final Chapter: Evil Santa''s Arena'
+  - Title: 'Final Chapter: Evil Santa''s Frozen Kingdom'
     Speaker: Narrator
-    NarrativeText: At the North Pole Summit, Evil Santa awaits with exploding gift bombs and his battle sleigh!
-    SlideImage: {fileID: 0}
+    NarrativeText: Inside the dark frozen castle, Evil Santa awaits with his giant cursed candy cane and gift bombs!
+    SlideImage: {fileID: 21300000, guid: 2e9c5e2291d86a043b37a82243025b63, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: 'Final Chapter: Evil Santa''s Arena'
+  - Title: 'Final Chapter: Evil Santa''s Frozen Kingdom'
     Speaker: Mission Santa
-    NarrativeText: Work together to defeat Evil Santa and save Christmas!
-    SlideImage: {fileID: 0}
+    NarrativeText: Defeat Evil Santa together to save Christmas and claim your festive rewards!
+    SlideImage: {fileID: 21300000, guid: 2e9c5e2291d86a043b37a82243025b63, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

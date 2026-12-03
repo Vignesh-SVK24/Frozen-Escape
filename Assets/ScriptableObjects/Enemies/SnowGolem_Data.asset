@@ -12,16 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d2760151d5157241b781eeb7d11ca72, type: 3}
   m_Name: SnowGolem_Data
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.EnemyDataSO
-  EnemyName: Ancient Snow Golem
+  EnemyName: Snow Golem
   Type: 2
-  MaxHealth: 280
-  PatrolSpeed: 2.2
-  ChaseSpeed: 4
+  MaxHealth: 300
+  PatrolSpeed: 2.4
+  ChaseSpeed: 4.2
   AttackDamage: 22
   AttackRange: 3.2
   AttackCooldown: 1.3
   KnockbackResistance: 0.85
-  VisionRange: 18
+  VisionRange: 20
   VisionAngle: 75
   HearingRadius: 4
   SuspicionFillRate: 1.2

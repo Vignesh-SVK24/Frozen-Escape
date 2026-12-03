@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d2760151d5157241b781eeb7d11ca72, type: 3}
   m_Name: Snowman_Data
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.EnemyDataSO
-  EnemyName: Frost Guard Snowman
+  EnemyName: Evil Snowman
   Type: 1
-  MaxHealth: 70
-  PatrolSpeed: 2.4
-  ChaseSpeed: 4.2
+  MaxHealth: 75
+  PatrolSpeed: 2.5
+  ChaseSpeed: 4.3
   AttackDamage: 14
   AttackRange: 2
   AttackCooldown: 1.3
   KnockbackResistance: 0
   VisionRange: 14
-  VisionAngle: 80
+  VisionAngle: 85
   HearingRadius: 4
   SuspicionFillRate: 1.2
   SuspicionDecayRate: 0.45

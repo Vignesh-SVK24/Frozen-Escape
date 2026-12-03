@@ -21,7 +21,7 @@ MonoBehaviour:
   AttackRange: 2
   AttackCooldown: 1.3
   KnockbackResistance: 0
-  VisionRange: 11
+  VisionRange: 12
   VisionAngle: 75
   HearingRadius: 4
   SuspicionFillRate: 1.2

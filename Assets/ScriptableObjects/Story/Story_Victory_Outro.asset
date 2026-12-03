@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Victory_Outro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: Christmas Saved!
+  - Title: Mission Santa Complete!
     Speaker: Narrator
-    NarrativeText: With Evil Santa defeated, the winter curse lifts and festive lights shine across the North Pole!
-    SlideImage: {fileID: 0}
+    NarrativeText: Evil Santa is defeated! Warm golden lights sparkle across the snowy kingdom once again.
+    SlideImage: {fileID: 21300000, guid: e1f1389652fad604cae80cd4303124c9, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: Christmas Saved!
+  - Title: Mission Santa Complete!
     Speaker: Mission Santa
-    NarrativeText: You receive heaps of Christmas Gifts, Candies, Sweets, and Winter Stars. Happy Holidays!
-    SlideImage: {fileID: 0}
+    NarrativeText: Christmas Gifts, Candies, Sweets, and Winter Stars rain down in celebration!
+    SlideImage: {fileID: 21300000, guid: e1f1389652fad604cae80cd4303124c9, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

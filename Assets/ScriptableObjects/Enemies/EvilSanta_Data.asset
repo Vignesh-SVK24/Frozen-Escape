@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.EnemyDataSO
   EnemyName: Evil Santa
   Type: 3
-  MaxHealth: 500
+  MaxHealth: 520
   PatrolSpeed: 3.2
   ChaseSpeed: 5.4
   AttackDamage: 24
-  AttackRange: 3
+  AttackRange: 3.2
   AttackCooldown: 1.3
   KnockbackResistance: 0.9
-  VisionRange: 24
+  VisionRange: 26
   VisionAngle: 180
   HearingRadius: 4
   SuspicionFillRate: 1.2

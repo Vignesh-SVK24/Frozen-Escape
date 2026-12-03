@@ -15,17 +15,17 @@ MonoBehaviour:
   SequenceId: Story_Level3_Intro
   SequenceBGM: {fileID: 0}
   Slides:
-  - Title: 'Chapter 3: Snowman Fortress'
+  - Title: 'Chapter 3: The Snowman Attack'
     Speaker: Narrator
-    NarrativeText: Evil Santa raises an army of patrolling Frost Guard Snowmen armed with icy snowballs.
-    SlideImage: {fileID: 0}
+    NarrativeText: In the abandoned snowy village, Evil Santa awakens an army of snowball-slinging Snowmen!
+    SlideImage: {fileID: 21300000, guid: 458983516908f9b469a31d2f6e453836, type: 3}
     FallbackTint: {r: 0.11, g: 0.21, b: 0.36, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0
-  - Title: 'Chapter 3: Snowman Fortress'
+  - Title: 'Chapter 3: The Snowman Attack'
     Speaker: Mission Santa
-    NarrativeText: Sneak past their vision cones or fight together, watch out for falling icicles and slippery ice!
-    SlideImage: {fileID: 0}
+    NarrativeText: Watch their patrol cones, dodge falling icicles, and unlock the Sleigh!
+    SlideImage: {fileID: 21300000, guid: 458983516908f9b469a31d2f6e453836, type: 3}
     FallbackTint: {r: 0.18, g: 0.14, b: 0.3, a: 1}
     VoiceOrSFX: {fileID: 0}
     AutoAdvanceSeconds: 0

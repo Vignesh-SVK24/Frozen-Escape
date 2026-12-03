@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Level1_Level1_SantasGarden
   m_EditorClassIdentifier: Assembly-CSharp::FrozenEscape.Data.LevelConfigSO
   LevelNumber: 1
-  LevelTitle: Santa's Decorated Garden
+  LevelTitle: 'Santa''s Garden: The Frozen Battle'
   SceneName: Level1_SantasGarden
   Mode: 0
-  ObjectiveDescription: "Playful PvP! Duel your friend and smash 6 Christmas decorations\u2014until Santa notices!"
+  ObjectiveDescription: "PvP Garden Duel! Fight your rival and watch out\u2014breaking 6 decorations awakens Evil Santa!"
   RequiredGardenDecorationsBroken: 6
   RequiredKeysToEscape: 0
   RequiredGiftsToEscape: 0
   RequireAllEnemiesDefeated: 0
-  AmbientWarmthDrainPerSecond: 0.6
+  AmbientWarmthDrainPerSecond: 0.5
   SnowIntensity: 0.35
-  FogColor: {r: 0.68, g: 0.8, b: 0.92, a: 1}
-  FogDensity: 0.012
+  FogColor: {r: 0.65, g: 0.8, b: 0.94, a: 1}
+  FogDensity: 0.008
   IntroStory: {fileID: 11400000, guid: 0e152c6d900f473428d3ef7b522357df, type: 2}
   OutroStory: {fileID: 0}
   LevelBGM: {fileID: 0}
